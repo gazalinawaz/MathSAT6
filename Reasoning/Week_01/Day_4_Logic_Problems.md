@@ -1,6 +1,7 @@
 # Week 1 - Day 4: Logic Problems
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 35 + 3 Challenge Questions**
 
 ## Section A: True or False Logic (10 minutes)
 
@@ -76,3 +77,65 @@ Read carefully and decide if each statement is TRUE or FALSE:
 21. Three boxes are labeled "Apples", "Oranges", and "Apples and Oranges". All labels are wrong. You can pick one fruit from one box. Which box do you choose to correctly label all boxes?
 
 22. You have 12 balls, all identical except one is slightly heavier. You have a balance scale and can use it only 3 times. How do you find the heavy ball?
+
+## Section D: Venn Diagram Logic (10 minutes)
+
+23. In a class of 30 students:
+    - 18 like football
+    - 15 like basketball
+    - 8 like both
+    How many like neither sport?
+
+24. At a party:
+    - 20 people like pizza
+    - 15 people like burgers
+    - 25 people like at least one
+    How many like both?
+
+25. In a survey:
+    - 40 people have a dog
+    - 30 people have a cat
+    - 10 have both
+    - 5 have neither
+    How many people were surveyed?
+
+## Section E: Sequence Logic (8 minutes)
+
+26. If all Bloops are Razzies and all Razzies are Lazzies, then all Bloops are definitely Lazzies. True or False?
+
+27. Some cats are black. Some black things are scary. Therefore, some cats are scary. True or False?
+
+28. If A is bigger than B, and B is bigger than C, which is smallest?
+
+29. Tom is older than Sarah but younger than Mike. Who is youngest?
+
+30. In a race: Amy finished before Ben. Ben finished after Claire but before David. Who came last?
+
+## Section F: Grid Logic (8 minutes)
+
+31. Four friends sit in a row:
+    - Alice is not at either end
+    - Bob is next to Alice
+    - Carol is at one end
+    - David is between Carol and Alice
+    What is the order?
+
+32. Three children have different colored shirts:
+    - Tom doesn't wear red
+    - The child in blue is taller than Sarah
+    - Sarah is taller than the child in green
+    - Mike wears blue
+    What color does each child wear?
+
+33. Five people are in a line:
+    - Emma is third
+    - Jack is before Emma
+    - Lily is after Emma
+    - Tom is first
+    - Where is Sarah?
+
+## Section G: Mathematical Logic (6 minutes)
+
+34. I think of a number, double it, add 6, and get 20. What was my number?
+
+35. The sum of two numbers is 50. Their difference is 10. What are the numbers?

@@ -1,6 +1,7 @@
 # Week 1 - Day 5: Mixed Reasoning Practice
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 40 + 3 Challenge Questions**
 
 ## Section A: Word Problems (10 minutes)
 
@@ -106,3 +107,53 @@
 26. A palindrome reads the same forwards and backwards (like NOON). Write three 4-letter palindromes.
 
 27. Using the digits 1, 2, 3, 4, 5, make the largest possible 5-digit number where no digit repeats.
+
+## Section E: Speed Reasoning (10 minutes)
+
+28. Quick analogies:
+    a) Glove is to Hand as Sock is to _____
+    b) Breakfast is to Morning as Lunch is to _____
+    c) Spring is to Summer as Autumn is to _____
+
+29. Quick codes:
+    If A=1, B=2, C=3, what is the sum of ABC?
+
+30. Quick patterns:
+    5, 10, 15, 20, ___
+
+31. Quick logic:
+    If all dogs bark and Max barks, is Max definitely a dog?
+
+32. Quick sequences:
+    Monday, Wednesday, Friday, _____
+
+33. Quick odd one out:
+    a) 2, 4, 6, 9, 8
+    b) Cat, Dog, Table, Horse
+    c) Red, Blue, Green, Square
+
+## Section F: Complex Mixed Problems (10 minutes)
+
+34. A code uses: Vowels = position in alphabet, Consonants = double their position
+    What does BAD equal?
+
+35. In a sequence, each number is the sum of the previous two:
+    3, 5, 8, 13, 21, _____
+
+36. Four children are different ages:
+    - Amy is older than Ben
+    - Ben is younger than Carol
+    - Carol is younger than Amy
+    - David is the oldest
+    Put them in age order.
+
+37. If NORTH is to SOUTH as EAST is to _____?
+
+38. What comes next in this pattern?
+    A1, B2, C3, D4, _____
+
+39. A bag has 3 red, 4 blue, and 5 green marbles.
+    What fraction are blue?
+
+40. Complete the analogy:
+    12 is to 3 as 20 is to _____

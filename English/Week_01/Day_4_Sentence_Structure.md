@@ -1,6 +1,7 @@
 # Week 1 - Day 4: Sentence Structure
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 28 + Writing Task**
 
 ## Section A: Simple, Compound, and Complex Sentences (12 minutes)
 
@@ -76,3 +77,87 @@
     - At least one compound sentence
     - At least one complex sentence
     Label each sentence type.
+
+## Section D: Subordinate Clauses (10 minutes)
+
+14. Identify the subordinate clause in these sentences:
+    a) Although it was late, we continued working.
+    b) The book, which was on the table, belongs to me.
+    c) I'll call you when I arrive home.
+
+15. Add subordinate clauses using these conjunctions:
+    a) because: I stayed home _____.
+    b) although: _____, she won the race.
+    c) if: _____, we'll go to the beach.
+    d) while: I read a book _____.
+
+16. Combine these sentences using relative pronouns (who, which, that, where, when):
+    a) The girl is my sister. She won the prize.
+    b) This is the house. I grew up here.
+    c) Monday is the day. We start school then.
+
+17. Add appropriate subordinating conjunctions:
+    a) _____ it was raining, we stayed inside.
+    b) I'll help you _____ you need me.
+    c) She studied hard _____ she wanted to pass.
+    d) _____ I was walking, I saw a rainbow.
+
+## Section E: Sentence Variety (8 minutes)
+
+18. Rewrite these sentences starting with different words:
+    a) The dog barked loudly at the stranger.
+       Start with: Loudly, _____
+    b) I went to the shop after I finished my homework.
+       Start with: After _____
+
+19. Combine these short sentences into one well-structured sentence:
+    a) The sun was shining. The birds were singing. It was a perfect day.
+    b) Tom ran fast. He missed the bus. He was late for school.
+
+20. Expand these simple sentences by adding details:
+    a) The cat slept.
+    b) Children played.
+    c) Rain fell.
+
+21. Turn these statements into questions:
+    a) She is going to the cinema.
+    b) They have finished their homework.
+    c) The train arrives at 3 o'clock.
+
+## Section F: Fronted Adverbials (8 minutes)
+
+22. Add fronted adverbials to these sentences:
+    a) _____, the sun began to set.
+    b) _____, we heard a loud noise.
+    c) _____, the children ran outside.
+
+23. Identify the fronted adverbial:
+    a) In the morning, I always have breakfast.
+    b) Without hesitation, she jumped into the water.
+    c) Before long, the storm had passed.
+
+24. Rewrite these sentences with a fronted adverbial:
+    a) The children played happily in the garden.
+    b) We arrived at the station at exactly 9 o'clock.
+    c) She spoke with great confidence.
+
+## Section G: Avoiding Common Errors (6 minutes)
+
+25. Fix these run-on sentences:
+    a) I love reading books they take me to different worlds.
+    b) The weather was terrible we stayed home all day.
+    c) She finished her work she went out to play.
+
+26. Correct these sentence fragments:
+    a) When I went to the shop.
+    b) The boy with the red hat.
+    c) Running quickly down the street.
+
+27. Improve these sentences by varying the structure:
+    a) I woke up. I had breakfast. I went to school. I met my friends.
+    b) The dog was big. The dog was brown. The dog was friendly.
+
+28. Rewrite these sentences to make them more concise:
+    a) Due to the fact that it was raining, we decided to stay inside.
+    b) In spite of the fact that she was tired, she continued working.
+    c) The reason why I was late is because I missed the bus.

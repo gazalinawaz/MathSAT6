@@ -1,6 +1,7 @@
 # Week 2 - Day 1: Ratio and Proportion
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 28 + 3 Challenge Questions**
 
 ## Section A: Understanding Ratio (10 minutes)
 
@@ -45,3 +46,66 @@
 **Challenge Question:**
 
 15. The ratio of cats to dogs in a pet shop is 3:5. After 6 more dogs arrive, the ratio becomes 3:7. How many cats and dogs were there originally?
+
+## Section D: Advanced Ratio Problems (10 minutes)
+
+16. The ratio of boys to girls in a school is 7:8. If there are 450 students in total, how many boys and girls are there?
+
+17. Divide £240 in the ratio 2:3:5.
+
+18. Three friends invest money in the ratio 4:5:6. If the total investment is £3,000, how much did each person invest?
+
+19. A recipe for 6 people uses 450g of flour. How much flour is needed for:
+    a) 4 people?
+    b) 9 people?
+    c) 15 people?
+
+20. The angles in a triangle are in the ratio 2:3:4. What are the three angles?
+
+21. Simplify these ratios to their simplest form:
+    a) 24:36
+    b) 45:60:75
+    c) 100:150:200
+
+## Section E: Scale and Maps (8 minutes)
+
+22. A map has a scale of 1:25,000. What is the actual distance if the map distance is:
+    a) 4 cm?
+    b) 8 cm?
+    c) 12 cm?
+
+23. On a scale drawing, 2 cm represents 5 m. What length on the drawing represents:
+    a) 15 m?
+    b) 25 m?
+    c) 40 m?
+
+24. A model car is built to a scale of 1:20. If the model is 15 cm long, how long is the real car?
+
+25. Two towns are 15 km apart. On a map with scale 1:50,000, how far apart are they in cm?
+
+## Section F: Direct and Inverse Proportion (6 minutes)
+
+26. If 8 workers can build a wall in 12 days, how long would it take:
+    a) 6 workers?
+    b) 12 workers?
+    c) 4 workers?
+
+27. A car uses 8 litres of fuel to travel 96 km. How much fuel is needed to travel:
+    a) 120 km?
+    b) 180 km?
+    c) 240 km?
+
+28. If 5 taps can fill a tank in 40 minutes, how long would it take:
+    a) 10 taps?
+    b) 8 taps?
+    c) 4 taps?
+
+---
+
+**Challenge Questions:**
+
+29. The ratio of red to blue to green marbles is 3:4:5. If there are 24 more green marbles than red marbles, how many marbles are there in total?
+
+30. A and B share money in the ratio 3:5. If A receives £60 less than B, how much money is shared in total?
+
+31. A recipe uses ingredients in the ratio flour:sugar:butter = 5:3:2. If you use 400g of flour, what is the total weight of all ingredients?

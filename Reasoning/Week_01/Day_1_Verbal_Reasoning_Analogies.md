@@ -1,6 +1,7 @@
 # Week 1 - Day 1: Verbal Reasoning - Analogies
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 35 + 3 Challenge Questions**
 
 ## Section A: Word Analogies (15 minutes)
 
@@ -80,3 +81,62 @@ Find the pattern and complete:
 21. FLOWER is to REWOLF as GARDEN is to _______
 
 22. If MONDAY is to YADNOM, what is FRIDAY backwards?
+
+## Section D: Complex Analogies (10 minutes)
+
+23. Complete these more difficult analogies:
+    a) Architect is to Building as Composer is to _____
+    b) Chapter is to Book as Verse is to _____
+    c) Oar is to Rowboat as Pedal is to _____
+    d) Thermometer is to Temperature as Barometer is to _____
+
+24. Find the relationship:
+    a) Caterpillar is to Butterfly as Tadpole is to _____
+    b) Acorn is to Oak as Seed is to _____
+    c) Calf is to Cow as Foal is to _____
+    d) Pupil is to Eye as Petal is to _____
+
+25. Tool and function analogies:
+    a) Hammer is to Nail as Screwdriver is to _____
+    b) Telescope is to Stars as Microscope is to _____
+    c) Compass is to Direction as Clock is to _____
+    d) Thermometer is to Heat as Ruler is to _____
+
+26. Part to whole:
+    a) Wheel is to Car as Wing is to _____
+    b) Page is to Book as Key is to _____
+    c) Petal is to Flower as Branch is to _____
+    d) Finger is to Hand as Toe is to _____
+
+27. Cause and effect:
+    a) Rain is to Wet as Fire is to _____
+    b) Study is to Knowledge as Practice is to _____
+    c) Exercise is to Fitness as Sleep is to _____
+    d) Smile is to Happy as Frown is to _____
+
+## Section E: Multiple Relationships (8 minutes)
+
+28. These analogies have two relationships. Find both:
+    COLD is to HOT as WINTER is to _____
+    (Opposite AND Season)
+
+29. MORNING is to BREAKFAST as EVENING is to _____
+    a) Night   b) Dinner   c) Sleep   d) Dark
+
+30. AUTHOR is to BOOK as ARTIST is to _____
+    a) Paint   b) Brush   c) Painting   d) Gallery
+
+31. DOCTOR is to HOSPITAL as CHEF is to _____
+    a) Food   b) Kitchen   c) Restaurant   d) Cook
+
+32. FLOUR is to BREAD as GRAPES are to _____
+    a) Fruit   b) Wine   c) Vineyard   d) Purple
+
+33. HAPPY is to ECSTATIC as ANGRY is to _____
+    a) Mad   b) Furious   c) Upset   d) Cross
+
+34. WHISPER is to SHOUT as TRICKLE is to _____
+    a) Water   b) Stream   c) Gush   d) Flow
+
+35. BEGINNING is to END as DAWN is to _____
+    a) Morning   b) Dusk   c) Night   d) Evening

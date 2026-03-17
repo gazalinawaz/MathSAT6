@@ -1,6 +1,7 @@
 # Week 1 - Day 5: Decimals and Percentages
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 30 + 3 Challenge Questions**
 
 ## Section A: Decimals (10 minutes)
 
@@ -68,3 +69,76 @@
 **Challenge Question:**
 
 15. A book costs £12.50. The price increases by 20% and then decreases by 20%. What is the final price? Is it the same as the original price? Explain why or why not.
+
+## Section D: Decimal Multiplication and Division (10 minutes)
+
+16. Calculate:
+    a) 3.5 × 4
+    b) 2.6 × 5
+    c) 4.25 × 8
+
+17. Calculate:
+    a) 12.5 ÷ 5
+    b) 18.6 ÷ 3
+    c) 24.8 ÷ 4
+
+18. Calculate:
+    a) 2.5 × 3.2
+    b) 4.5 × 1.6
+    c) 3.6 × 2.5
+
+19. A bottle holds 1.5 litres. How much do 12 bottles hold?
+
+20. If 6 pencils cost £3.60, how much does one pencil cost?
+
+21. Round these to 2 decimal places:
+    a) 4.567
+    b) 12.345
+    c) 0.999
+
+## Section E: Advanced Percentages (10 minutes)
+
+22. Calculate:
+    a) 15% of 200
+    b) 35% of 80
+    c) 45% of 160
+
+23. Calculate:
+    a) 5% of £240
+    b) 12% of £350
+    c) 18% of £450
+
+24. A shop has a sale with 30% off all items. What is the sale price of:
+    a) A shirt originally £45
+    b) Shoes originally £80
+    c) A jacket originally £120
+
+25. In a test, Sarah scored 42 out of 50. What percentage is this?
+
+26. A school has 450 students. 52% are girls. How many boys are there?
+
+27. The price of a bike increases from £240 to £288. What is the percentage increase?
+
+28. Convert these:
+    a) 0.45 to a percentage and a fraction
+    b) 3/5 to a decimal and a percentage
+    c) 65% to a decimal and a fraction
+
+29. A savings account has £500. It earns 4% interest per year. How much interest is earned in one year? What is the total amount after one year?
+
+30. In a survey of 200 people:
+    - 35% liked chocolate
+    - 28% liked vanilla
+    - The rest liked strawberry
+    
+    How many people liked each flavor?
+
+---
+
+**Challenge Questions:**
+
+31. A number is increased by 25% to give 75. What was the original number?
+
+32. A shop increases prices by 20% and then offers a 20% discount. Is the final price the same as the original? Prove your answer with an example.
+
+33. What percentage of 1 hour is 45 minutes? What percentage of 1 km is 350m?

@@ -1,6 +1,7 @@
 # Week 1 - Day 2: Verbal Reasoning - Codes
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 35 + 3 Challenge Questions**
 
 ## Section A: Letter Codes (15 minutes)
 
@@ -86,3 +87,54 @@ Use the code to answer these questions:
     What does CAT equal in this code?
 
 22. If MATHS = 13+1+20+8+19 = 61, what does ENGLISH equal?
+
+## Section E: Pattern Codes (10 minutes)
+
+23. If the pattern is: first letter stays, last letter moves to second position:
+    CAT → CTA, what does DOG become?
+
+24. If the pattern is: reverse the word and add 1 to each letter:
+    CAT → UBD (TAC + 1), what does BAT become?
+
+25. Number-letter combinations:
+    If A1, B2, C3... and 1A = 1+1=2, 2B = 2+2=4
+    What is 3C?
+
+26. If RED = 27 (R=18, E=5, D=4), what does BLUE equal?
+
+27. Mixed operations:
+    If CAT = 3×1×20 = 60, what does DOG equal?
+
+## Section F: Advanced Code Breaking (10 minutes)
+
+28. Crack the code:
+    APPLE = 50, ORANGE = 60, BANANA = ?
+    (Hint: Count something in the words)
+
+29. If in a code:
+    - Vowels = 5
+    - Consonants = 2
+    What does SCHOOL equal?
+
+30. Position and value code:
+    If A in position 1 = 1, B in position 2 = 4 (2×2)
+    What is C in position 3?
+
+31. Reverse alphabet code (A=26, B=25, C=24...):
+    What does CAT equal?
+
+32. If every letter moves forward by its position in the word:
+    CAT → DBW (C+1, A+2, T+3)
+    What does BAG become?
+
+33. Vowel-consonant code:
+    Vowels stay the same, consonants move forward by 1:
+    CAT → DBU, what does DOG become?
+
+34. Sum and product:
+    If CAT = (3+1+20) + (3×1×20) = 84
+    What does BAT equal?
+
+35. Pattern recognition:
+    If MONDAY = 6 (letters), TUESDAY = 7
+    What code is being used? What is WEDNESDAY?

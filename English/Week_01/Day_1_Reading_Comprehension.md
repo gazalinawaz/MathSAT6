@@ -1,6 +1,7 @@
 # Week 1 - Day 1: Reading Comprehension
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 25 questions across 3 passages**
 
 ## Passage 1: The Ancient Library
 
@@ -49,3 +50,37 @@ Read the beginning of this story and answer the questions:
 14. What do you predict will happen next in the story? Give reasons for your answer.
 
 15. How do you think Sarah is feeling when she notices the other swimmer pulling ahead? Explain your answer.
+
+## Passage 3: Inference and Deduction (15 minutes)
+
+Read this passage carefully:
+
+*The old clock tower stood silent in the town square. For fifty years, its bells had rung out every hour, marking the passage of time for generations of townspeople. Children had grown up listening to its chimes, workers had set their schedules by it, and elderly residents remembered when it was first built.*
+
+*But three months ago, the bells had stopped. The mechanism had finally worn out, and the town council said there was no money to repair it. Some people barely noticed the silence, too busy with their modern phones and digital watches. Others felt a strange emptiness each time they passed the square, missing the familiar sound that had been part of their lives for so long.*
+
+*Then, one morning, something changed. A group of local children had been learning about their town's history at school. They decided to raise money for the repairs by organizing a sponsored walk. Their enthusiasm spread through the community like wildfire. Soon, local businesses were donating, families were contributing, and even the mayor joined the fundraising effort.*
+
+*Within two months, they had raised enough money. The clock tower's bells would ring again.*
+
+### Questions
+
+16. How long had the clock tower been working before it stopped?
+
+17. Why did the bells stop ringing?
+
+18. What does the phrase "spread through the community like wildfire" mean?
+
+19. How did different people react to the silence? Give two examples from the text.
+
+20. What inspired the children to raise money for the clock tower?
+
+21. What does this story suggest about the importance of community?
+
+22. Find and copy a phrase that shows the clock tower was important to many people.
+
+23. Why do you think some people "barely noticed the silence"?
+
+24. What does the word "enthusiasm" mean in this context?
+
+25. What is the main message or theme of this passage? Explain your answer using evidence from the text.

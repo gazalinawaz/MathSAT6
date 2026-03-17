@@ -1,6 +1,7 @@
 # Week 2 - Day 4: Geometry - Properties of Shapes
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 30 + 3 Challenge Questions**
 
 ## Section A: Angles (10 minutes)
 
@@ -65,3 +66,70 @@
 **Challenge Question:**
 
 16. A shape has 4 sides. Two angles are 90° each. The other two angles are equal. What are these angles? What type of quadrilateral is this?
+
+## Section D: Circles (10 minutes)
+
+17. Name these parts of a circle:
+    a) The distance from the center to the edge
+    b) The distance across the circle through the center
+    c) The distance around the circle
+
+18. If the radius of a circle is 7 cm, what is the diameter?
+
+19. If the diameter of a circle is 24 cm, what is the radius?
+
+20. Calculate the circumference using C = πd (use π = 3.14):
+    a) Diameter = 10 cm
+    b) Diameter = 14 cm
+    c) Radius = 5 cm
+
+21. Calculate the area using A = πr² (use π = 3.14):
+    a) Radius = 4 cm
+    b) Radius = 7 cm
+    c) Diameter = 12 cm
+
+22. A circular pond has a diameter of 8 m. What is its circumference?
+
+## Section E: Coordinates (8 minutes)
+
+23. Plot these points on a coordinate grid:
+    a) (3, 4)
+    b) (5, 2)
+    c) (1, 6)
+
+24. What are the coordinates of these points?
+    (Describe points on a grid - A at (2,3), B at (5,1), C at (4,6))
+
+25. A square has corners at (1,1), (1,4), (4,4), and (4,1). What is:
+    a) The length of each side?
+    b) The area?
+    c) The perimeter?
+
+26. Find the midpoint between:
+    a) (2, 4) and (6, 4)
+    b) (1, 3) and (5, 7)
+
+## Section F: 3D Shapes (6 minutes)
+
+27. Name these 3D shapes:
+    a) 6 square faces
+    b) 1 circular base, 1 curved surface, 1 vertex
+    c) 2 circular bases, 1 curved surface
+
+28. How many faces, edges, and vertices does a cube have?
+
+29. A cuboid has dimensions 6 cm × 4 cm × 3 cm. What is:
+    a) Its volume?
+    b) Its surface area? (Hint: 2(lw + lh + wh))
+
+30. A triangular prism has triangular ends with base 6 cm and height 4 cm. The length is 10 cm. What is the volume?
+
+---
+
+**Challenge Questions:**
+
+31. A rectangle has vertices at (1,2), (5,2), (5,6), and (1,6). What is its area? If you reflect it in the y-axis, what are the new coordinates?
+
+32. The area of a circle is 78.5 cm² (use π = 3.14). What is the radius?
+
+33. A cylinder has radius 5 cm and height 12 cm. What is its volume? (V = πr²h, use π = 3.14)

@@ -1,6 +1,7 @@
 # Week 1 - Day 3: Non-Verbal Reasoning - Patterns and Sequences
 
-**Time: 30 minutes**
+**Time: 45-50 minutes**
+**Total Questions: 35 + 3 Challenge Questions**
 
 ## Section A: Shape Sequences (10 minutes)
 
@@ -90,3 +91,59 @@ Look at the pattern and choose what comes next:
 
 22. What comes next? 2, 3, 5, 7, 11, 13, _______
     (Hint: These are special numbers!)
+
+## Section E: Complex Sequences (10 minutes)
+
+23. What comes next? 1, 1, 2, 3, 5, 8, 13, _______
+    (Fibonacci sequence)
+
+24. What comes next? 2, 6, 12, 20, 30, _______
+    (Pattern: n × (n+1))
+
+25. What comes next? 1, 4, 9, 16, 25, 36, _______
+    (Square numbers)
+
+26. What comes next? 1, 8, 27, 64, _______
+    (Cube numbers)
+
+27. What number is missing? 2, 5, 10, 17, __, 37
+    (Add consecutive odd numbers: +3, +5, +7, +9, +11)
+
+28. Complete the pattern: 100, 96, 88, 76, 60, _______
+    (Subtract 4, then 8, then 12, then 16...)
+
+## Section F: Shape Transformations (10 minutes)
+
+29. If a shape rotates 90° clockwise each time:
+    Start: ↑, Next: →, Then: ↓, Then: _______
+
+30. Mirror image patterns:
+    If 'b' becomes 'd' when reflected, what does 'p' become?
+
+31. Shading patterns:
+    If squares are shaded in order: ■□□, □■□, □□■, _______
+
+32. Size progression:
+    Small, Medium, Large, Small, Medium, _______
+
+33. Multiple transformations:
+    A triangle rotates 45° AND gets smaller each time.
+    After 4 steps, what has happened?
+
+## Section G: Grid Patterns (8 minutes)
+
+34. Complete the 3×3 grid pattern:
+    ```
+    ● ○ ●
+    ○ ● ○
+    ● ○ ?
+    ```
+    What goes in the ?
+
+35. Number grid pattern:
+    ```
+    2  4  6
+    4  6  8
+    6  8  ?
+    ```
+    What number replaces the ?
